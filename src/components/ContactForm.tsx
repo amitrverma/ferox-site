@@ -75,20 +75,6 @@ export default function ContactForm() {
             </p>
           </div>
 
-          {/* United Kingdom */}
-          <div>
-            <div className="bg-yellow-400 text-black font-bold py-2 text-xl mb-3">
-              United Kingdom
-            </div>
-
-            <p className="mt-3 font-bold text-yellow-400">SheSparks</p>
-            <p>
-              <span className="font-semibold">Address:</span> United Kingdom
-            </p>
-            <p className="text-white underline">hello@she-sparks.co.uk</p>
-            <p className="text-white underline">www.she-sparks.co.uk</p>
-          </div>
-
           {/* Rest of the world */}
           <div>
             <div className="bg-yellow-400 text-black font-bold py-2 text-xl mb-3">
